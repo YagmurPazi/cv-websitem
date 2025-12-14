@@ -1,0 +1,298 @@
+:root {
+  --bg-body: #f8fafc;
+  --bg-card: #ffffff;
+  --text-main: #334155;
+  --text-light: #64748b;
+  --primary: #8000ff; /* İstediğin mor renk */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--bg-body);
+  color: var(--text-main);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: 0.3s;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 10%;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.2rem;
+  color: var(--primary);
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.nav-links a:hover {
+  color: var(--primary);
+}
+
+/* --- HAREKETLİ SPLIT HERO (GÜNCELLENDİ) --- */
+.split-hero {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  display: flex; /* Yan yana dizmek için */
+  overflow: hidden;
+  margin-bottom: 50px;
+}
+
+.side {
+  flex: 1; /* Başlangıçta ikisi de EŞİT (Yarı yarıya) */
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  position: relative;
+
+  /* SİHİRLİ KOD BURASI: Geçiş hızı */
+  transition: flex 800ms ease-in-out;
+  cursor: pointer; /* Tıklanabilir hissi ver */
+}
+
+/* ÜZERİNE GELİNCE BÜYÜME EFEKTİ */
+.side:hover {
+  flex: 3; /* Üzerine gelinen taraf 3 kat büyüsün */
+}
+
+/* SOL TARAF (Karanlık) */
+.coder-side {
+  background-color: #1e1e1e;
+  color: #00ff41;
+  text-align: right;
+  padding-right: 60px; /* Merkeze çok yaklaşmasın */
+}
+
+/* SAĞ TARAF (Aydınlık) */
+.student-side {
+  background-color: #f8fafc;
+  color: #2563eb;
+  text-align: left;
+  padding-left: 60px;
+}
+
+.side h2 {
+  font-size: 3rem;
+  font-weight: 900;
+  margin-bottom: 10px;
+  font-family: "Courier New", monospace;
+  white-space: nowrap; /* Yazı sıkışınca alt satıra inmesin */
+}
+
+.side p {
+  font-size: 1.2rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* --- ORTADAKİ FOTOĞRAF (ADHAM TARZI) --- */
+
+/* Önce split-hero'nun konumlandırma yapabilmesi için bunu ekleyelim */
+.split-hero {
+  position: relative; /* İçindeki fotoğraf buna göre konumlanacak */
+}
+
+.split-avatar {
+  position: absolute;
+  left: 50%; /* Sayfanın tam ortasına git */
+
+  /* --- İNCE AYAR BÖLÜMÜ --- */
+
+  /* 1. YATAY AYAR (Kafa hizası): */
+  /* Eğer yüzün çizginin SAĞINDA kalıyorsa bu sayıyı eksi yap (örn: -60%). */
+  /* Eğer yüzün çizginin SOLUNDA kalıyorsa bu sayıyı artır (örn: -40%). */
+  /* Deneme yanılma ile -45%, -55% gibi değerler vererek tam ortayı bul. */
+  transform: translateX(-39%);
+
+  /* 2. DİKEY AYAR (Yukarı/Aşağı): */
+  /* Fotoğrafı aşağıdan başlatıyoruz. */
+  /* Eğer kafan çok yukarıda kaldıysa eksi değer vererek aşağı çek (örn: -50px). */
+  bottom: -20px;
+
+  /* --- GENEL AYARLAR --- */
+  height: 400px; /* Fotoğrafın boyutu */
+  width: auto;
+  z-index: 10;
+  pointer-events: none;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.3));
+}
+
+/* MOBİL UYUMLULUK */
+@media (max-width: 768px) {
+  .split-avatar {
+    height: 300px; /* Mobilde daha küçük olsun */
+    bottom: auto;
+    top: 50%;
+    transform: translate(-50%, -50%);
+  }
+}
+/* --- MOBİL UYUMLULUK --- */
+@media (max-width: 768px) {
+  .split-hero {
+    flex-direction: column; /* Telefondaysa alt alta olsun */
+    height: auto;
+  }
+
+  /* Telefondaysa büyüme efektini İPTAL ET (Kullanışsız olur) */
+  .side {
+    width: 100%;
+    height: 300px;
+    flex: none;
+    padding: 0 !important;
+  }
+  .side:hover {
+    flex: none;
+  } /* Telefondaysa büyümesin */
+
+  .coder-side {
+    text-align: center;
+    justify-content: flex-start;
+    padding-top: 50px !important;
+  }
+  .student-side {
+    text-align: center;
+    justify-content: flex-end;
+    padding-bottom: 50px !important;
+  }
+
+  .center-image-container {
+    position: absolute; /* Telefondada ortada kalsın */
+  }
+
+  .split-avatar {
+    height: 250px; /* Fotoğrafı küçült */
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
+/* --- DİĞER İÇERİKLER --- */
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 50px 20px;
+}
+
+section {
+  margin-bottom: 100px;
+}
+
+.section-title {
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  color: var(--text-main);
+  border-bottom: 2px solid var(--primary);
+  display: inline-block;
+}
+
+.skills-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.skill-tag {
+  background: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.project-card {
+  background: var(--bg-card);
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #f1f5f9;
+  transition: transform 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+.project-card h4 {
+  margin-bottom: 10px;
+  color: var(--text-main);
+}
+.project-card p {
+  color: var(--text-light);
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+.btn-mail {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 30px;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  font-weight: bold;
+  border-radius: 6px;
+}
+.btn-mail:hover {
+  background: var(--primary);
+  color: white;
+}
+/* --- YAN YANA DÜZEN AYARLARI --- */
+
+.yan-yana-kutu {
+  display: flex; /* İçindekileri yan yana diz */
+  gap: 60px; /* İki kutu arasında boşluk bırak */
+  align-items: flex-start; /* Yukarıdan hizala */
+  margin-bottom: 100px; /* Altındaki 'Projeler' ile mesafe koy */
+}
+
+/* Kutu içindeki section'ların ayarı */
+.yan-yana-kutu section {
+  flex: 1; /* Mevcut alanı eşit paylaşsınlar (%50 - %50) */
+  margin-bottom: 0; /* Ekstra boşluk olmasın */
+}
+
+/* MOBİL UYUMLULUK (Telefonda bozulmasın diye) */
+@media (max-width: 768px) {
+  .yan-yana-kutu {
+    flex-direction: column; /* Telefonda tekrar alt alta olsun */
+    gap: 40px;
+  }
+}
