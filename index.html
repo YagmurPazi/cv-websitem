@@ -4,94 +4,87 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Yağmur Pazı | Yazılım Mühendisliği Öğrencisi</title>
-
     <meta
       name="description"
       content="Yağmur Pazı | Yaşar Üniversitesi Yazılım Mühendisliği öğrencisi portföy sitesi."
     />
-
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
     <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
   </head>
 
   <body>
     <nav class="navbar">
-      <div class="logo">Yağmur Pazı</div>
+      <div class="logo">
+        <span class="logo-icon">&lt;/&gt;</span> Yağmur Pazı
+      </div>
       <ul class="nav-links">
-        <li><a href="#hakkimda">Hakkımda</a></li>
-        <li><a href="#yetenekler">Yetenekler</a></li>
-        <li><a href="#projeler">Projeler</a></li>
-        <li><a href="#iletisim">İletişim</a></li>
+        <li><a href="#hakkimda" class="nav-item">Hakkımda</a></li>
+        <li><a href="#yetenekler" class="nav-item">Yetenekler</a></li>
+        <li><a href="#projeler" class="nav-item">Projeler</a></li>
+        <li><a href="#iletisim" class="nav-cta">İletişim</a></li>
       </ul>
     </nav>
 
     <header class="split-hero">
       <div class="side coder-side">
+        <div class="bg-grid"></div>
         <div class="content">
-          <h2>&lt;Coder /&gt;</h2>
-          <p>Java, Python, SQL, C, C++</p>
+          <h2 class="glitch-text">&lt;Coder /&gt;</h2>
+          <div class="code-wrapper">
+            <span class="code-line">const skills = [</span>
+            <span class="code-line indent">"Java", "Python", "SQL",</span>
+            <span class="code-line indent">"HTML5 & CSS3", "C++"</span>
+            <span class="code-line">];</span>
+            <span class="cursor">_</span>
+          </div>
         </div>
       </div>
 
       <div class="side student-side">
+        <div class="bg-dots"></div>
         <div class="content">
-          <h2>Öğrenci</h2>
-          <p>Yazılım Mühendisliği Öğrencisi</p>
+          <h2>Yazılım<br />Mühendisliği<br />Öğrencisi</h2>
+          <p>Teori & Pratik</p>
         </div>
       </div>
 
       <div class="center-image-container">
-        <img
-          src="/Users/yagmurpazi/Desktop/cv-websitem/image.png"
-          alt="Profilim"
-          class="split-avatar"
-        />
+        <img src="image.png" alt="Yağmur Pazı Profil" class="split-avatar" />
       </div>
+
+      <a href="#hakkimda" class="scroll-down">
+        <i class="fa-solid fa-arrow-down"></i>
+      </a>
+      <!-- <a href="CV.pdf'" target="_blank" class="download-cv-btn"> -->
+        <i class="fa-solid fa-file-arrow-down"></i> CV İndir
+      </a>
     </header>
+
     <main class="container">
-      <div class="yan-yana-kutu">
-        <section id="hakkimda">
+      <div class="split-layout">
+        <section id="hakkimda" class="about-section">
           <h3 class="section-title">Hakkımda</h3>
 
-          <p style="margin-bottom: 25px; text-align: justify">
-            <strong>Yaşar Üniversitesi</strong> Yazılım Mühendisliği 3. sınıf
-            öğrencisi olarak, yazılım geliştirme süreçlerine mühendislik
-            disipliniyle yaklaşıyorum. Temel hedefim, edindiğim teorik altyapıyı
-            güncel teknolojilerle birleştirerek; ölçeklenebilir, güvenli ve
-            performanslı kurumsal çözümler üretmektir.
+          <p class="about-text">
+            <strong>Merhaba! Ben Yağmur Pazı.</strong> Yaşar Üniversitesi
+            Yazılım Mühendisliği 3. sınıf öğrencisi olarak, yazılım geliştirme
+            süreçlerine mühendislik disipliniyle yaklaşıyorum. Temel hedefim,
+            edindiğim teorik altyapıyı güncel teknolojilerle birleştirerek;
+            ölçeklenebilir, güvenli ve performanslı kurumsal çözümler
+            üretmektir.
           </p>
 
-          <div
-            style="
-              background: var(--bg-card);
-              padding: 20px;
-              border-radius: 8px;
-              border-left: 4px solid var(--primary);
-              margin-bottom: 25px;
-            "
-          >
-            <h4
-              style="
-                color: var(--text-main);
-                font-size: 1rem;
-                margin-bottom: 15px;
-                font-weight: 700;
-              "
-            >
-              Akademik ve Teknik Odak Alanlarım
-            </h4>
-            <ul
-              style="
-                list-style-type: square;
-                padding-left: 20px;
-                font-size: 0.95rem;
-                color: var(--text-light);
-                line-height: 1.8;
-              "
-            >
+          <div class="focus-box">
+            <h4>Akademik ve Teknik Odak Alanlarım</h4>
+            <ul>
               <li>
                 <strong>Yazılım Mimarisi ve Tasarım:</strong> Sürdürülebilir kod
                 yapıları ve Design Patterns uygulamaları.
@@ -111,7 +104,7 @@
             </ul>
           </div>
 
-          <p style="text-align: justify">
+          <p class="about-text">
             Eğitim hayatım boyunca <strong>İşletim Sistemleri</strong> ve
             <strong>Ağ Mimarileri</strong> gibi temel mühendislik derslerinde
             yetkinlik kazandım. Kariyerime Backend Geliştirme ve Kurumsal
@@ -120,70 +113,221 @@
           </p>
         </section>
 
-        <section id="yetenekler">
-          <h3 class="section-title">Teknik Yetkinlikler</h3>
+        <div id="yetenekler" class="skills-section">
+          <h3 class="section-title skills-title">Teknik Yetkinlikler</h3>
 
-          <div class="skills-wrapper">
-            <span class="skill-tag">Java</span>
-            <span class="skill-tag">SQL</span>
-            <span class="skill-tag">Python</span>
+          <div class="skills-grid">
+            <div class="skill-card">
+              <div class="card-header">
+                <i class="fa-solid fa-code header-icon"></i>
+                <h3>Programlama Dilleri</h3>
+              </div>
+              <div class="skill-list">
+                <span class="skill-item"
+                  ><i class="fa-brands fa-java"></i> Java</span
+                >
+                <span class="skill-item"
+                  ><i class="fa-brands fa-python"></i> Python</span
+                >
+                <span class="skill-item"
+                  ><i class="fa-solid fa-database"></i> SQL</span
+                >
+                <span class="skill-item"
+                  ><i class="fa-brands fa-html5"></i> HTML5 & CSS3</span
+                >
+                <span class="skill-item"
+                  ><i class="fa-solid fa-c"></i> C / C++</span
+                >
+              </div>
+            </div>
 
-            <span class="skill-tag">Object Oriented Programming</span>
-            <span class="skill-tag">Veritabanı Yönetimi</span>
+            <div class="skill-card highlight-card">
+              <div class="card-header">
+                <i class="fa-solid fa-brain header-icon"></i>
+                <h3>Core Mühendislik</h3>
+              </div>
+              <div class="skill-list">
+                <span class="skill-item">Object Oriented Prog.</span>
+                <span class="skill-item">Data Structures & Algo.</span>
+                <span class="skill-item">Design Patterns</span>
+                <span class="skill-item">Clean Code Principles</span>
+              </div>
+            </div>
 
-            <span class="skill-tag">HTML5 & CSS3</span>
-            <span class="skill-tag">Git & GitHub</span>
-            <span
-              class="skill-tag"
-              style="border-color: var(--primary); color: var(--primary)"
-              >Design Patterns & Clean Code</span
-            >
-            <span
-              class="skill-tag"
-              style="border-color: var(--primary); color: var(--primary)"
-              >Veritabanı Yönetimi & SQL Optimizasyonu</span
-            >
-            <span
-              class="skill-tag"
-              style="border-color: var(--primary); color: var(--primary)"
-              >Algoritma & Veri Yapıları</span
-            >
-            <span
-              class="skill-tag"
-              style="border-color: var(--primary); color: var(--primary)"
-              >Backend Mimarisi & RESTful API</span
-            >
+            <div class="skill-card">
+              <div class="card-header">
+                <i class="fa-solid fa-server header-icon"></i>
+                <h3>Backend & Sistem</h3>
+              </div>
+              <div class="skill-list">
+                <span class="skill-item"
+                  ><i class="fa-solid fa-network-wired"></i> RESTful API</span
+                >
+                <span class="skill-item"
+                  ><i class="fa-solid fa-table"></i> DB Optimization</span
+                >
+                <span class="skill-item"
+                  ><i class="fa-brands fa-linux"></i> Linux / Unix</span
+                >
+                <span class="skill-item"
+                  ><i class="fa-solid fa-sitemap"></i> UML Modeling</span
+                >
+              </div>
+            </div>
+
+            <div class="skill-card">
+              <div class="card-header">
+                <i class="fa-solid fa-toolbox header-icon"></i>
+                <h3>Araçlar & Süreçler</h3>
+              </div>
+              <div class="skill-list">
+                <span class="skill-item"
+                  ><i class="fa-brands fa-git-alt"></i> Git & GitHub</span
+                >
+                <span class="skill-item"
+                  ><i class="fa-solid fa-list-check"></i> Agile / Scrum</span
+                >
+                <span class="skill-item"
+                  ><i class="fa-solid fa-bug"></i> Unit Testing</span
+                >
+              </div>
+            </div>
           </div>
-        </section>
+        </div>
       </div>
-      <section id="projeler">
+
+      <section id="projeler" class="projects-section">
         <h3 class="section-title">Seçili Projelerim</h3>
+
         <div class="projects-grid">
-          <div class="project-card">
-            <h4>Kütüphane Otomasyonu</h4>
-            <p>Java ve SQL kullanılarak geliştirilmiş masaüstü uygulaması.</p>
-            <a href="#" style="color: var(--primary); font-size: 0.9rem"
-              >Detaylar →</a
-            >
+          <div class="project-card featured" data-aos="fade-up">
+            <div class="card-top">
+              <span class="badge-group"
+                ><i class="fa-solid fa-users"></i> Grup Projesi</span
+              >
+              <span class="badge-db"
+                ><i class="fa-solid fa-database"></i> SQL Odaklı</span
+              >
+            </div>
+            <h4>Art Gallery & Auction System</h4>
+            <p>
+              Sanat eserlerinin açık artırma usulüyle satıldığı, gelişmiş bir
+              masaüstü uygulaması. Teklif verme ve doğrulama süreçleri
+              <strong>Stored Procedures</strong> ve
+              <strong>Triggers</strong> kullanılarak veritabanı seviyesinde
+              yönetilmektedir.
+            </p>
+            <div class="tech-stack">
+              <span>Java Swing</span>
+              <span>MySQL</span>
+              <span>JDBC</span>
+            </div>
+            <div class="card-links">
+              <a
+                href="https://github.com/this-Demir/ArtGallery_SwingUI"
+                target="_blank"
+                class="btn-text"
+              >
+                Kodu İncele <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
           </div>
-          <div class="project-card">
+
+          <div class="project-card" data-aos="fade-up">
+            <div class="card-top">
+              <span class="badge-solo"
+                ><i class="fa-solid fa-user"></i> Bireysel</span
+              >
+            </div>
+            <h4>Kütüphane Otomasyonu</h4>
+            <p>
+              Kitap ödünç alma, iade takibi ve üye yönetimini sağlayan CRUD
+              tabanlı sistem. Veri tutarlılığı ve kullanıcı dostu arayüz
+              tasarımı üzerine odaklanılmıştır.
+            </p>
+            <div class="tech-stack">
+              <span>Java</span>
+              <span>MSSQL / MySQL</span>
+              <span>OOP</span>
+            </div>
+            <div class="card-links">
+              <a href="#" class="btn-text">
+                Detaylar <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="project-card" data-aos="fade-up">
+            <div class="card-top">
+              <span class="badge-solo"
+                ><i class="fa-solid fa-user"></i> Bireysel</span
+              >
+            </div>
             <h4>Kişisel Portföy Sitesi</h4>
-            <p>Modern HTML/CSS teknikleriyle hazırlanmış web sitesi.</p>
-            <a href="#" style="color: var(--primary); font-size: 0.9rem"
-              >Detaylar →</a
-            >
+            <p>
+              Modern web teknolojileri kullanılarak tasarlanmış, mobil uyumlu
+              (responsive) ve kişisel markamı yansıtan tanıtım sitesi.
+            </p>
+            <div class="tech-stack">
+              <span>HTML5</span>
+              <span>CSS3 (Grid/Flex)</span>
+              <span>Git</span>
+            </div>
+            <div class="card-links">
+              <a href="#" class="btn-text">
+                Bu Site <i class="fa-solid fa-check"></i>
+              </a>
+            </div>
           </div>
         </div>
       </section>
 
-      <section id="iletisim">
-        <h3 class="section-title">İletişim</h3>
-        <p>Projeleriniz için bana ulaşabilirsiniz.</p>
-        <a href="mailto:email@adresin.com" class="btn-mail">Mail Gönder</a>
+      <section id="iletisim" class="contact-section">
+        <h3 class="section-title">İletişim & Bağlantılar</h3>
+
+        <div class="contact-card-wrapper">
+          <div class="contact-content">
+            <p>
+              Projelerimi incelemek, kodlarımı gözden geçirmek veya iletişime
+              geçmek için aşağıdaki bağlantıları kullanabilirsiniz.
+            </p>
+
+            <div class="social-links">
+              <a
+                href="https://github.com/YagmurPazi"
+                target="_blank"
+                class="social-btn github"
+              >
+                <i class="fa-brands fa-github"></i>
+                <span>GitHub</span>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/yagmurpazi/"
+                target="_blank"
+                class="social-btn linkedin"
+              >
+                <i class="fa-brands fa-linkedin-in"></i>
+                <span>LinkedIn</span>
+              </a>
+
+              <a href="mailto:yagmurpazi@gmail.com" class="social-btn email">
+                <i class="fa-solid fa-envelope"></i>
+                <span>Mail Gönder</span>
+              </a>
+            </div>
+          </div>
+        </div>
       </section>
     </main>
 
     <footer class="footer">© 2025 Yağmur Pazı</footer>
-    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1000 /* Animasyon süresi */,
+        once: true /* Sadece bir kere çalışsın */,
+      });
+    </script>
   </body>
 </html>
